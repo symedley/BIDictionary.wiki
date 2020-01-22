@@ -10,7 +10,7 @@ Development Processes
 
 Top Level Architecture
 
-Database Design
+Database Considerations, Database Schema
 
 DJango - how to get started, how we use it
 
