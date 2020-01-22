@@ -1,5 +1,4 @@
-It will be:
-a dictionary of Business Intelligence terms
+It will be a dictionary of Business Intelligence terms available on the web.
 
 ## Features:
 * incremental search,
