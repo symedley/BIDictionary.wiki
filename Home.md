@@ -12,8 +12,8 @@ Top Level Architecture
 
 Database Considerations, Database Schema
 
-DJango - how to get started, how we use it
+Django - how to get started, how we use it
 
-Python - the Python work that goes with DJango
+Python - the Python work that goes with Django
 
 Tools and Resources
