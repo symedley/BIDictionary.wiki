@@ -10,3 +10,6 @@ For example, instead of daily 15 minute stand-up meetings, each day everyone sho
 ### Resources:
 * Read about Scrum here: https://www.scrumguides.org/
 * Read about Agile here: https://agilemanifesto.org/
+
+***
+## Scrum in a nutshell
