@@ -5,8 +5,7 @@ https://github.com/wwcgitworkshop/GithubWorkshop
 
 * Images are missing, go to above line ^^ to view source
 
-## Git Workshop
-[Github Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf "Github Cheat Sheet")
+* [Github Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf "Github Cheat Sheet")
 
 
 ## Git Manual
