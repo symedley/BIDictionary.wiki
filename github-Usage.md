@@ -1,9 +1,11 @@
 Steps to use github
 
-maybe it updates like G docs?
-
 From WWCode Workshop
-# Git Workshop
+https://github.com/wwcgitworkshop/GithubWorkshop
+
+* Images are missing, go to above line ^^ to view source
+
+## Git Workshop
 [Github Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf "Github Cheat Sheet")
 
 
@@ -17,21 +19,21 @@ $ git help
 >**TIP:** exit help by simply typing *q*
 
 
-## Fork the remote respository
+## Fork the remote repository _(first time only)_
 ![alt text](src/img/fork.png "Fork Repo")
 
 
-## Create your local respository
+## Create your local repository
 
-Create a folder for the repository:
+Create a folder for the repository: _(first time only)_
 ```bash
 $ mkdir <folder_name>
 $ cd <folder_name>
 ```
 
-Clone the fork into your new folder:
+Clone the fork into your new folder: _(first time only)_
 ```bash
-$ git clone https://github.com/<username>/GithubWorkshop
+$ git clone https://github.com/<username>/REPOSITORY_NAME
 
 ```
 
@@ -41,7 +43,7 @@ $ git clone https://github.com/<username>/GithubWorkshop
 
 Go into the git directory:
 ```bash
-$ cd GithubWorkshop
+$ cd REPOSITORY_NAME
 
 ```
 
