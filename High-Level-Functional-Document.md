@@ -7,8 +7,8 @@ It will be a dictionary of Business Intelligence terms available on the web.
 * bulk upload of kind to populate the database initially
 
 ## Overly simplistic mock ups of the pages to be build:
-The concept is simple. The layout might vary.
-Mockup of the main page:
+The concept is simple. The layout might vary, but you get the idea.
+<br>Mockup of the main page:
 ![mockup dictionary home page](https://lh3.googleusercontent.com/zJDbqAg1Q9Q2Pv_5bd-9YSTnvx19awH7oftaAmweUDTeOVyuscqEorj_YKbY9GExDmZ-6XD_xsjWnT-8c4lf8ZEGNzHu90rsj9P9VXP8j39CIlW_23dR878I43fzAzlGrL-wYmrhg7c0FAOX8AWt56z1Bg0x8In1poUVWxETJBlib1YPQiJIZbjYVazFbnOiLEclm0mvI7s7UtUHHy5eItiaJL5nVvpTdahxBsSPBCMB8yslGOyc_ovE5EW7rXRav5B4iUq2825oSGnejbPYKip_fEDNSZg3cRMmS_3Sk84oH5wJ0G1ThmRTz83DCr6c8bVsmT53nKAz7c6M4VHOdXMy6EXrSYOYPMJMPegCCNs4oZnuSkZ-hScVmgQzg4NrtVm-a3KT_YKvhpIdUgWV9XId2nwmCcAJKweNOAZc9fhHECkBd7erlde5rv0GcNb5Q4VZSCcZ9UbOmR9ZTF_8BAbjXeFYxC0Cf7rig3MtpyN1wrk1-wklXFGzJ80Upr8bKeESurLU5XuWMUEUWOd8NOOzR93maauFEtroWi3FyJ0-obliYGo5hHO9RFrhUIedArmRWDAUWZ0crvyUdw_lBehvL3aERAdylnM8auN7_fQhTw0pkiR15zy2_dzV22Ndnvcy5eEPrLSYwIOd_AzrGRd_GR9iZnEqrL4vvnsF0UaOxsCDosOqhx2q-Bu6lD4o8F3Ek-lm9KRSMOZHGJhOykXNP65zE5HFvA4QtQNcjxa4Sb2M=w646-h467-no)
 
 Mockup of the team login page:
