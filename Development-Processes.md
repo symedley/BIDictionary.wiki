@@ -1,6 +1,6 @@
 **Communication:**
-* "Slack" for discussions
-* Trello for items of work and tracking who is doing what and by when
+* **Slack** for discussions
+* **Trello** for items of work and tracking who is doing what and by when
 
 ***
 ## Scrum in a nutshell
