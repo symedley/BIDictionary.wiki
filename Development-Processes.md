@@ -15,7 +15,7 @@ For example, instead of daily 15 minute stand-up meetings, each day everyone sho
 ## Scrum in a nutshell
 
 ***
-###STandup meeting - 15 minutes
+### Standup meeting - 15 minutes
 on Slack, on each workday, the scrummaster will start a stnadup thread. Each member of dev team will give an update to take the place of a real standup meeting.  This is to all be in the BID channel. For one day, all standup updates should be in one thread. 
 
 ONce a week, do a standup meeting via zoom or in person.
