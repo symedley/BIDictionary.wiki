@@ -32,7 +32,7 @@ Dev team members to mark Trello cards as done, include appropriate comments to a
 ***
 
 Product Backlog = list of all the jobs that have been proposed
-PBI = Product Backlog Item
+<br>PBI = Product Backlog Item
 
 
 ### Resources:
