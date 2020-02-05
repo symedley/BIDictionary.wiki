@@ -19,5 +19,5 @@ The concept is simple. The layout might vary, but you get the idea.
 <br>
 Which is followed by
 > The new definition was successfully entered into the database at <timestamp>
-or
+<br>or
 > The following error was encountered when entering your data: <gremlins attacked the ethernet, or whatever>
