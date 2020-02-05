@@ -16,7 +16,7 @@ The scrum timeline:
 
 
 ### Standup meeting - 15 minutes
-On Slack, on each workday, the scrummaster will start a standup meeting thread. Each member of dev team will give an update to take the place of a real standup meeting.  This is to all be in the BID channel. For one "meeting", all standup updates should be in one thread. 
+On Slack, on Mondays and Fridays, the scrummaster will start a standup meeting thread. Each member of dev team will give an update to take the place of a real standup meeting.  This is to all be in the BID channel. For one "meeting", all standup updates should be in one thread. 
 
 Once a week, do a standup meeting via zoom or in person.
 
