@@ -11,7 +11,7 @@ The scrum timeline:
 * A 2 week sprint starts
 * Sprint Planning Meeting -- in which dev team and product owner refine the backlog and choose project backlog items to move to the current sprint backlog, assign PBIs to dev team members
 * 15min "scrum" or "standup meeting" -- Mondays: via Slack, Wednesdays: in person or on Zoom, Fridays: via Slack
-* Sprint Review Meeting -- we present what was finished
+* (near the end of 2 weeks) Sprint Review Meeting -- we present what was finished
 * Sprint Retrospective -- we examine what went well and what didn't and thereby improve our team.
 
 
