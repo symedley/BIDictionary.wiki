@@ -35,6 +35,7 @@ Product Backlog = list of all the jobs that have been proposed
 <br>PBI = Product Backlog Item
 
 
+***
 ### Resources:
 * Read about Scrum here: https://www.scrumguides.org/
 * Read about Agile here: https://agilemanifesto.org/
