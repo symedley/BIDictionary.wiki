@@ -16,3 +16,8 @@ The concept is simple. The layout might vary, but you get the idea.
 
 ### Mockup of the new BI term input page:
 ![](https://lh3.googleusercontent.com/Tm3qUc7z6PvRhDLsh8UL8FqY4O-jxhGv2h4tdhtfppqT-prILHa_PuUCYwBsKIz7QhG0IBugXf8df4m7ax9fyKr-vUO8LAwyV9eUqBrLVCxLfrS3XSKVLUdm7R6wVecaqggRS4Sd7DkZURLAkKTDhlC-kI0mj1w9Kh3c6J8CU0qj59KZ1VOYz7-QY32Fmba0IFddtXUPGL8051AhYJIOJ4wf8kmb79YdynxHMU79RzxbpG2TiDeRxlx18kQ9CjKiazF7t68hDyqZ0--Z6H33bHLszGBaWC0VZNA2rKYV4YGf6PpTlK5LCB5-f1G3B6HbDAuLS6db1IrICYOvFPfYPhu6hwgIhLAv4X-15zl5ZfN4p76o7LR9v7L3mpk_UDObsKEfeJK7YUNhhGwP7b2xGV7HKjgkk8mIbNyOAysXexZafjxPGzBiYzgCik1ktlUWcvXsq_c4T17Gb8q4vGKG9juuipcKIjQ0PEnkYsbjA-WMCixdCha-7z5yFgetZCljklZqtG4p1OSwaAXwMf98nR72f7CofpJKWD2TvzNOU7fr8oRIziP_TIPCngr1IKwNH1N0dQiMYObwFitFTluXAp4L6mpKRktiOpFgQefkGey_VpByEa8LbZlYwAn9TNodT9bLOS_GIyBFhepCt3UhImXX8FJi9elWNb7WQz7EVsrwFppv16iTYss=w697-h622-no)
+<br>
+Which is followed by
+> The new definition was successfully entered into the database at <timestamp>
+or
+> The following error was encountered when entering your data: <gremlins attacked the ethernet, or whatever>
