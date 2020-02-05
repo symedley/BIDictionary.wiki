@@ -1,5 +1,5 @@
 **Communication:**
-* Slack for discussions
+* "Slack" for discussions
 * Trello for items of work and tracking who is doing what and by when
 
 ***
